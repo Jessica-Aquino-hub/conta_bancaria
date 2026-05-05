@@ -2,7 +2,7 @@ package conta_bancaria.model;
 
 import conta_bancaria.util.Cores;
 
-public class Conta {
+public abstract class Conta { // add o abstract
 	private int numero;
 	private int agencia;
 	private int tipo;
